@@ -6,9 +6,9 @@ komutlarının envanteri. Yalnızca doğrulanmış bilgi yazılır; denenmemiş 
 
 | Araç | Giriş durumu | Model seçimi | Başsız komut | Sonuç | Tarih |
 | --- | --- | --- | --- | --- | --- |
-| Claude Code | abonelikle girişli (Lenovo); `ANTHROPIC_API_KEY` boş (2026-12-07'de doğrulandı) | `--model <ad ya da takma ad>`; haiku denendi | `claude -p "<istem>" --model haiku --max-turns 1` (kota düşer) | çalışıyor (basit istem, doğru cevap); kota ölçülmedi | 2026-12-07 |
-| Codex | ChatGPT ücretsiz hesapla girişli (Lenovo ve Asus; Asus'ta yalnızca giriş doğrulandı) | gpt-6-luna (varsayılan; seçim denenmedi) | `codex exec --sandbox read-only "<istem>"` | çalışıyor, limit hatası yok, çağrı başı ~4.100 token | 2026-12-07 |
-| agy | Google hesabıyla girişli (Lenovo sürüm 1.1.21; Asus sürüm 1.1.13, Asus'ta da girişli ve `agy -p` çalıştı) | `--model <id>`; modeller `agy models` ile listelenir (Gemini 4 Neon/Carbon/Hydrogen, Orchestrator'lar, Claude Opus 5.5, Claude Sonnet 5.5) | `agy -p "<istem>" --model <id> --print-timeout 2m` | çalışıyor (basit istem, çıkış 0); limit ölçülmedi | 2026-12-07 |
+| Claude Code | abonelikle girişli (Lenovo); `ANTHROPIC_API_KEY` boş (2026-12-07'de doğrulandı) | `--model <ad ya da takma ad>`; haiku, sonnet, opus denendi, çalışıyor | `claude -p "<istem>" --model haiku --max-turns 1` (kota düşer) | çalışıyor (basit istem, doğru cevap); kota ölçülmedi | 2026-12-07 |
+| Codex | ChatGPT ücretsiz hesapla girişli (Lenovo ve Asus; Asus'ta yalnızca giriş doğrulandı) | `-m <model>`; `-m gpt-6-luna` denendi, çalışıyor (varsayılan da gpt-6-luna) | `codex exec --sandbox read-only "<istem>"` | çalışıyor, limit hatası yok, çağrı başı ~4.100 token | 2026-12-07 |
+| agy | Google hesabıyla girişli (Lenovo sürüm 1.1.21; Asus sürüm 1.1.13, Asus'ta da girişli ve `agy -p` çalıştı) | `--model <id>`; modeller `agy models` ile listelenir (Gemini 4 Neon/Carbon/Hydrogen, Orchestrator'lar, Claude Opus 5.5, Claude Sonnet 5.5); `--model gemini-4-neon-low` Asus'ta çalışıyor | `agy -p "<istem>" --model <id> --print-timeout 2m` | çalışıyor (basit istem, çıkış 0); limit ölçülmedi | 2026-12-07 |
 | gh | girişli (Lenovo, keyring; kapsam gist, read:org, repo, workflow) | uygulanmaz | gh komutları doğrudan çalışır | `pr create`, `pr checks`, `pr merge` çalıştı | 2026-12-07 |
 | Copilot Student | GitHub hesabıyla etkin, Student planı (10 Aralık 2027'ye kadar) | denenmedi | denenmedi | etkin; dahil kullanım 0 / 200 AI kredisi, ek kullanım kapalı ($0 bütçe); bulut ajanı Faz 3'te denenecek | 2026-12-07 |
 
