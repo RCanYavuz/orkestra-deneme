@@ -19,3 +19,9 @@ komutlarının envanteri. Yalnızca doğrulanmış bilgi yazılır; denenmemiş 
 - agy etkileşimli oturumunun varsayılan modeli Claude Opus 5.5 (low); oturum içinden komut verirsen Opus turu da harcanır. Başsız testi düz PowerShell'de yap.
 - `agy models` bilgi mesajını stderr'e yazar; PowerShell çıkış kodu 1 gösterir ama liste eksiksizdir.
 - agy için `--dangerously-skip-permissions` kullanılmaz.
+
+## Model seçimi (7 Aralık, Asus)
+
+- `claude -p "..." --model haiku | sonnet | opus`: üçü de çalışıyor. Küçük çağrılar hafta kotasını ölçülebilir değiştirmedi (%66 → %66).
+- `codex exec -m gpt-6-luna "..."`: çalışıyor, tek kelimelik görev yaklaşık 3,3–3,8 bin token. Onay isteyemez, sandbox salt okunur.
+- `agy -p "..." --model gemini-4-neon-low`: çalışıyor.
