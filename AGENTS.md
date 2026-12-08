@@ -44,3 +44,9 @@ uv run todo add "Süt al"      # uygulamayı çalıştır (add / list / done)
 - `docs/spec.md` — yeni özellik tanımı
 - `docs/karar-kaydi.md` — mimari / teknik karar kaydı
 - `docs/devir-notu.md` — oturum veya iş devri notu
+## Çalışma ilkeleri (karpathy-skills'ten uyarlandı)
+
+- **Önce düşün:** varsayımını söyle; istek belirsizse kod yazmadan sor.
+- **Sade tut:** yalnız isteneni çözen en az kodu yaz; istenmemiş özellik ve soyutlama ekleme.
+- **Nokta değişiklik:** yalnız işin gerektirdiği satırlara dokun; çevredeki kodu kendiliğinden düzeltme.
+- **Hedefle çalış:** işe başlamadan başarı ölçütünü belirle (ör. geçmesi gereken test) ve sonunda doğrula.
