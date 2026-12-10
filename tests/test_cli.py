@@ -45,6 +45,13 @@ def test_saved_file_is_valid_utf8_json(store):
     assert data == [{"id": 1, "title": "Çay demle", "done": False}]
 
 
+def test_save_creates_missing_parent_dirs(tmp_path):
+    store = TaskStore(tmp_path / "a" / "b" / "todos.json")
+    tasks = [Task(1, "Süt al")]
+    store.save(tasks)
+    assert store.load() == tasks
+
+
 def test_format_task():
     assert format_task(Task(1, "A")) == "[ ] 1. A"
     assert format_task(Task(2, "B", done=True)) == "[x] 2. B"
