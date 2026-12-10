@@ -85,4 +85,4 @@ def test_cli_done_unknown_returns_error(tmp_path, capsys):
 
 def test_cli_list_empty(tmp_path, capsys):
     assert main(["--file", str(tmp_path / "t.json"), "list"]) == 0
-    assert capsys.readouterr().out.strip() == "Görev yok."
+    assert capsys.readouterr().out.strip() == "Henüz görev yok."

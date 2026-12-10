@@ -93,7 +93,7 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "list":
             tasks = [t for t in store.load() if not (args.pending and t.done)]
             if not tasks:
-                print("Görev yok.")
+                print("Henüz görev yok.")
             for task in tasks:
                 print(format_task(task))
         elif args.command == "done":
