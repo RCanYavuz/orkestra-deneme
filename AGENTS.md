@@ -25,7 +25,7 @@ uv run todo add "Süt al"      # uygulamayı çalıştır (add / list / done)
 ## Kurallar
 
 1. **`main` dalına doğrudan yazma yok.** Her iş ayrı dalda yapılır, `main`'e yalnızca PR ile girer.
-   Push ve PR açma işini insan yapar.
+   Push ve PR açma işini insan yapar. → Ajan yalnız kendi iş dalını gönderebilir; PR açma ve birleştirme işini insan yapar.
 2. **Gizli dosyalara dokunma.** `.env`, `.env.*`, `secrets/`, `~/.ssh/` ve benzeri dosyaları
    okuma, düzenleme, commit etme. Gizli bilgi koda veya loglara yazılmaz.
 3. **Küçük adımlar.** Her commit tek bir mantıklı değişiklik içerir; büyük işi parçala.
